@@ -2,6 +2,8 @@
 
 This mod enables Maxis face sliders for infants, as well as making the infant stage accessible for editing in Body Shop.
 
+Download from the [releases page](https://github.com/ran-amok/ts2-infant-face-slider-unlock/releases).
+
 Created with Claude Code. ASI compiled from source through GitHub Actions.
 
 ## REQUIREMENTS:
