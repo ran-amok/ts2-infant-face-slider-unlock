@@ -6,6 +6,8 @@ Download from the [releases page](https://github.com/ran-amok/ts2-infant-face-sl
 
 Created with Claude Code. ASI compiled from source through GitHub Actions.
 
+https://github.com/user-attachments/assets/3d040d8a-5f05-4f34-87a1-3fe1c392ef01
+
 ## REQUIREMENTS:
 - Ultimate Collection, Legacy Collection, or disc-based install including Mansions & Gardens.
 - Face templates with infant faces. You can use [meowingcookie's Maxis-match templates](https://modthesims.info/d/676276/maxis-infant-face-templates.html) or any other default replacement or custom face templates with infant faces.
