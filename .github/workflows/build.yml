@@ -4,7 +4,7 @@ name: build
 # from src/infantface-game.c and infantface-bodyshop.asi from
 # src/infantface-bodyshop.c — and keeps them as a workflow artifact.  Pushing
 # a tag v* also publishes a GitHub Release holding those same two files, every
-# packages/*.package, and SHA256SUMS.
+# packages/*.package and packages/*.zip, and SHA256SUMS.
 #
 # The released .asi files are never uploaded by a person: they are the output
 # of the `build` job below, for the tagged commit.  Three independent ways to
@@ -110,7 +110,7 @@ jobs:
           mkdir -p release
           cp artifacts/infantface-game.asi artifacts/infantface-bodyshop.asi release/
           shopt -s nullglob
-          for p in packages/*.package; do cp "$p" release/; done
+          for p in packages/*.package packages/*.zip; do cp "$p" release/; done
           (cd release && sha256sum * > SHA256SUMS)
           cat release/SHA256SUMS
       - name: Create the release
