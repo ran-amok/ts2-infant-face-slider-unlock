@@ -23,12 +23,19 @@ name: build
 #
 #   3. Read the run.  The Actions run for the tag prints the sha256s it
 #      built; the release's SHA256SUMS carries the same ones.
+#
+# A push or pull request that touches only Markdown (the README) builds
+# nothing.  Tag pushes always build: GitHub does not evaluate path filters on
+# tags.  The Actions tab's "Run workflow" button (workflow_dispatch) builds on
+# demand.
 
 on:
   push:
     branches: [main]
     tags: ['v*']
+    paths-ignore: ['**.md']
   pull_request:
+    paths-ignore: ['**.md']
   workflow_dispatch:
 
 permissions:
