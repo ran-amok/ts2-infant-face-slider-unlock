@@ -5,8 +5,8 @@
 #     out/infantface-bodyshop.asi  src/infantface-bodyshop.c  for Body Shop
 #
 # `make` on any Linux box with i686-w64-mingw32-gcc; the GitHub Actions
-# workflow in .github/workflows/build.yml runs exactly this, and the released
-# .asi files are the files that run produced.
+# workflow in .github/workflows/release.yml runs exactly this, and the
+# released .asi files are the files that run produced.
 #
 # THE BUILD IS REPRODUCIBLE: no timestamp goes into the PE header
 # (--no-insert-timestamp), no path or date into the code, so the same source
@@ -21,6 +21,10 @@
 # The one input besides the source is the build id below, which is compiled
 # into each .asi and printed on the first line of its log.  It comes from git;
 # building from a source archive (no .git), pass it: `make BUILD_ID=v1.0.0`.
+#
+# Do not rename the outputs. GNU ld derives a DLL's default ImageBase from a
+# hash of the output FILENAME, so building to a different name shifts the base
+# and every relocation with it: a different sha256 for identical code.
 CC      := i686-w64-mingw32-gcc
 CFLAGS  := -m32 -O2 -Wall -Wextra -std=gnu99 -fno-strict-aliasing
 LDFLAGS := -shared -static-libgcc -Wl,--enable-stdcall-fixup -s
