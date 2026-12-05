@@ -9,7 +9,7 @@ Created with Claude Code. ASI compiled from source through GitHub Actions.
 https://github.com/user-attachments/assets/3d040d8a-5f05-4f34-87a1-3fe1c392ef01
 
 ## REQUIREMENTS:
-- Ultimate Collection, Legacy Collection, or disc-based install including Mansions & Gardens.
+- Ultimate Collection, Legacy Collection, or disc-based install including Mansions & Gardens. Not tested under EA App/Origin.
 - Face templates with infant faces. You can use [meowingcookie's Maxis-match templates](https://modthesims.info/d/676276/maxis-infant-face-templates.html) or any other default replacement or custom face templates with infant faces.
 - Infant hairs. Not a hard requirement, but without them, you may get infants with missing scalps. I've included the three vanilla infant hairs as an optional download, **maxis_infant_hairs.package**. (Yes, there are three infant hairs in the game files, even though only one gets used normally). These have been extracted by other modders before, so if you have another version of them or other custom infant hairs, those will work too.
 - ["Mannequin babies can be born" mod by bloodredtoe](https://modthesims.info/d/292423/mannequin-babies-can-be-born.html), if using the mod for Body Shop. This adds infant textures for the mannequin skintone, which is required for preview icons for infants to be generated correctly in the Body Shop UI.
